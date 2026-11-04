@@ -273,8 +273,8 @@ killall Dock
 # Mission Control: group windows by app
 defaults write com.apple.dock expose-group-apps -bool true && killall Dock
 
-# Single Space across all displays (needs logout)
-defaults write com.apple.spaces spans-displays -bool true
+# Separate Spaces per display, so the menu bar and Dock show on every screen (needs logout)
+defaults write com.apple.spaces spans-displays -bool false
 
 # Disable macOS drag-to-tile (conflicts with AeroSpace)
 defaults write com.apple.WindowManager EnableTilingByEdgeDrag -bool false
@@ -511,8 +511,8 @@ defaults delete -g NSConvolutionOverride1            # revert to macOS 26 roundi
 # Mission Control groups windows by app (AeroSpace parks hidden windows in a corner, so they'd show tiny and scattered otherwise)
 defaults write com.apple.dock expose-group-apps -bool true && killall Dock
 
-# One Space set across all displays, recommended by AeroSpace (needs logout; UI: Desktop & Dock → Mission Control → "Displays have separate Spaces" off)
-defaults write com.apple.spaces spans-displays -bool true
+# Separate Spaces per display, so the menu bar and Dock show on every screen (needs logout; UI: Desktop & Dock → Mission Control → "Displays have separate Spaces" on). AeroSpace recommends off (true) for stability
+defaults write com.apple.spaces spans-displays -bool false
 
 # Turn off macOS drag-to-tile so it doesn't fight AeroSpace (UI: Desktop & Dock → Windows)
 defaults write com.apple.WindowManager EnableTilingByEdgeDrag -bool false
