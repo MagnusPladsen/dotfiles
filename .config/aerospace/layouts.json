@@ -44,6 +44,10 @@
       "windows": [
         {
           "bundleId": "com.superset.desktop"
+        },
+        {
+          "bundleId": "com.magnuspladsen.Flightdeck",
+          "width": 1195
         }
       ]
     },
