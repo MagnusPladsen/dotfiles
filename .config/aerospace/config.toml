@@ -181,6 +181,11 @@ run = 'layout floating'
 if.app-name-regex-substring = 'Paradev'
 run = ['layout tiling', 'move-node-to-workspace 4']
 
+# Flightdeck — menu-bar app (LSUIElement), so AeroSpace floats it unless told otherwise
+[[on-window-detected]]
+if.app-name-regex-substring = 'Flightdeck'
+run = 'layout tiling'
+
 # Proton Mail — always tile on workspace 3 (with Slack)
 [[on-window-detected]]
 if.app-id = 'ch.protonmail.desktop'
