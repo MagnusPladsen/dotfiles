@@ -10,7 +10,7 @@
     ],
     "defaultMode": "auto"
   },
-  "model": "opus",
+  "model": "opus[1m]",
   "skillOverrides": {
     "add-migration": "off",
     "changelog": "off",
@@ -186,38 +186,16 @@
     "coderabbit@claude-plugins-official": false,
     "typescript-lsp@claude-plugins-official": true,
     "skill-creator@claude-plugins-official": false,
-    "ui-ux-pro-max@ui-ux-pro-max-skill": false,
     "context7@claude-plugins-official": true,
     "figma@claude-plugins-official": false,
-    "cache-tax@claude-code-mods": true,
-    "replay-theater@claude-code-playground-mods": false,
     "swift-lsp@claude-plugins-official": true,
-    "pair-programming@pair-programming": true,
-    "ribbon@robonuggets": true
+    "cache-tax@claude-code-mods": true
   },
   "extraKnownMarketplaces": {
     "claude-code-mods": {
       "source": {
         "source": "github",
         "repo": "karanb192/claude-code-mods"
-      }
-    },
-    "claude-code-playground-mods": {
-      "source": {
-        "source": "directory",
-        "path": "/Users/magnuspladsen/git/claude-code-playground/claude-code/mods"
-      }
-    },
-    "pair-programming": {
-      "source": {
-        "source": "directory",
-        "path": "/Users/magnuspladsen/Downloads/pair-programming"
-      }
-    },
-    "robonuggets": {
-      "source": {
-        "source": "github",
-        "repo": "robonuggets/ribbon"
       }
     }
   },
