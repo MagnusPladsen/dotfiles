@@ -91,11 +91,6 @@ if.app-id = 'com.poncle.VampireSurvivors'
 check-further-callbacks = true
 run = 'layout floating'
 
-# Godot always opens on workspace 6, out of the way
-[[on-window-detected]]
-if.app-id = 'org.godotengine.godot'
-run = 'move-node-to-workspace 6'
-
 # PiP firefox
 [[on-window-detected]]
 if.window-title-regex-substring = 'Picture-In-Picture'
