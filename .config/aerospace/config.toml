@@ -91,6 +91,11 @@ if.app-id = 'com.poncle.VampireSurvivors'
 check-further-callbacks = true
 run = 'layout floating'
 
+# Godot always opens on workspace 6, out of the way
+[[on-window-detected]]
+if.app-id = 'org.godotengine.godot'
+run = 'move-node-to-workspace 6'
+
 # PiP firefox
 [[on-window-detected]]
 if.window-title-regex-substring = 'Picture-In-Picture'
@@ -158,6 +163,12 @@ if.app-id = 'com.poncle.vampirecrawlers'
 check-further-callbacks = true
 run = 'layout floating'
 
+# Booster Pack Heroes
+[[on-window-detected]]
+if.app-id = 'com.fundaygames.boosterpackheroes'
+check-further-callbacks = true
+run = 'layout floating'
+
 # Wine (all Wine-backed apps/games)
 [[on-window-detected]]
 if.app-name-regex-substring = 'wine'
@@ -181,9 +192,9 @@ run = 'layout tiling'
 if.app-id = 'org.godotengine.godot'
 run = 'layout floating'
 
-# Paradev — always tile on workspace 4
+# Claude desktop — always tile on workspace 4
 [[on-window-detected]]
-if.app-name-regex-substring = 'Paradev'
+if.app-id = 'com.anthropic.claudefordesktop'
 run = ['layout tiling', 'move-node-to-workspace 4']
 
 # Flightdeck — menu-bar app (LSUIElement), so AeroSpace floats it unless told otherwise
