@@ -91,6 +91,12 @@ if.app-id = 'com.poncle.VampireSurvivors'
 check-further-callbacks = true
 run = 'layout floating'
 
+# Godot and Mikazuki builds (also when launched from a shell, where the app name is "godot")
+# float on workspace 6 so test runs never cover or steal the working space
+[[on-window-detected]]
+if.app-name-regex-substring = 'godot|mikazuki'
+run = ['layout floating', 'move-node-to-workspace 6']
+
 # PiP firefox
 [[on-window-detected]]
 if.window-title-regex-substring = 'Picture-In-Picture'
