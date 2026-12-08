@@ -172,7 +172,7 @@
     "padding": 0
   },
   "enabledPlugins": {
-    "security-guidance@claude-plugins-official": false,
+    "security-guidance@claude-plugins-official": true,
     "claude-code-setup@claude-plugins-official": false,
     "csharp-lsp@claude-plugins-official": true,
     "github@claude-plugins-official": false,
@@ -189,13 +189,21 @@
     "context7@claude-plugins-official": true,
     "figma@claude-plugins-official": false,
     "swift-lsp@claude-plugins-official": true,
-    "cache-tax@claude-code-mods": true
+    "cache-tax@claude-code-mods": true,
+    "code-review@claude-code-plugins": true,
+    "cloudflare@cloudflare": true
   },
   "extraKnownMarketplaces": {
     "claude-code-mods": {
       "source": {
         "source": "github",
         "repo": "karanb192/claude-code-mods"
+      }
+    },
+    "cloudflare": {
+      "source": {
+        "source": "github",
+        "repo": "cloudflare/skills"
       }
     }
   },
@@ -280,10 +288,10 @@
   "modelSettings": {
     "claude-opus-5-5": {
       "effortLevel": "high",
-      "autoCompactWindow": 400000
+      "autoCompactWindow": "auto"
     },
     "claude-fable-5-1": {
-      "autoCompactWindow": 400000
+      "autoCompactWindow": "auto"
     }
   },
   "companyAnnouncements": [
@@ -306,5 +314,6 @@
   "skipDangerousModePermissionPrompt": true,
   "autoCompactEnabled": true,
   "switchModelsOnFlag": true,
+  "inputNeededNotifEnabled": false,
   "agentPushNotifEnabled": true
 }
