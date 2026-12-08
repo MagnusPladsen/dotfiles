@@ -43,7 +43,7 @@
       "layout": "tiles",
       "windows": [
         {
-          "bundleId": "com.superset.desktop"
+          "bundleId": "com.anthropic.claudefordesktop"
         },
         {
           "bundleId": "com.magnuspladsen.Flightdeck",

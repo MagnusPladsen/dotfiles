@@ -175,6 +175,12 @@ if.app-id = 'com.fundaygames.boosterpackheroes'
 check-further-callbacks = true
 run = 'layout floating'
 
+# The Spell Brigade (Windows build via Steam, no bundle id)
+[[on-window-detected]]
+if.app-name-regex-substring = 'spell ?brigade'
+check-further-callbacks = true
+run = 'layout floating'
+
 # Wine (all Wine-backed apps/games)
 [[on-window-detected]]
 if.app-name-regex-substring = 'wine'
